@@ -14,6 +14,11 @@
 3. Movement and selection
 3. Game end condition checking
 
+# Random Thoughts: 
+
+* Paint should dry after a set number of turns. 
+* To cue the player that the cell is about to dry, have it flash a few loops before it finalizes
+
 
 
 # Guidelines  
