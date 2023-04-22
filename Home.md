@@ -1,4 +1,4 @@
-# Make The Game Run
+# Iteration 1
 
 1.  Display the board's grid 
 2.  Read arrow keys for coordinate selection
@@ -8,7 +8,7 @@
 7.  Exit!  
 
 
-# Make The Game More Interesting
+# Iteration 2
 
 1. Add a class to represent the non-player CPU 
 2. Extend board data to include which player marks the cell
