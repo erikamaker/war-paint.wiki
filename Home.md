@@ -17,9 +17,6 @@
 4. For now, we'll have the CPU pick the first non-blue cell it finds. 
 
 
-
-
-
 # Random Thoughts: 
 
 * Stop clock ? 
