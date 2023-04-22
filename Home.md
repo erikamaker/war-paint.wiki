@@ -1,24 +1,28 @@
-# First Things First, Let's Make The Game Run: 
+# Make The Game Run
 
 1.  Display the board's grid 
 2.  Read arrow keys for coordinate selection
-3.  Read the return / space bar for toggling color
+3.  Read the space bar for toggling color
 4.  Track which squares are filled vs empty
-6.  Display "Victory!" when all cells are filled
+6.  Display "Game Over!" when all cells are filled
 7.  Exit!  
 
-# And After That, Let's Flesh Out First Drafts: 
 
-1. Storing data for the game
-2. Rendering via curses
-3. Movement and selection
-3. Game end condition checking
+# Make The Game More Interesting
+
+1. Add a class to represent the non-player CPU 
+2. Extend board data to include which player marks the cell
+   - E.G. rather than @painted being boolean, @painted could be assigned a state of :player or :cpu 
+3. Have loop task player for their move first, then CPU for theirs. 
+4. For now, we'll have the CPU pick the first non-blue cell it finds. 
+
+
+
+
 
 # Random Thoughts: 
 
-* Paint should dry after a set number of turns. 
-* To cue the player that the cell is about to dry, have it flash a few loops before it finalizes
-
+* Stop clock ? 
 
 
 # Guidelines  
